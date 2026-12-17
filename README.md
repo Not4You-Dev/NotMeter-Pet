@@ -2,8 +2,8 @@
 
 Static Global client assets used by [NotMeter Pet Insight Map](https://notmeter.com/pet-tracker.html).
 
-- Verteron, Altgard and Chaotic Lower Reshanta map backgrounds and authored monster / Kibelisk positions.
-- 200 pet definitions, client icons, growth requirements and verified acquisition sources.
+- Verteron, Altgard, Eltnen, Morheim and Chaotic Lower, Middle and Outer Reshanta map backgrounds and authored monster / Kibelisk positions.
+- 221 pet definitions (200 regular and 21 special), 16,938 spawn positions, client icons and confirmed acquisition routes. Unknown sources are left empty.
 - Eight official client languages; website interface translations are maintained in the main NotMeter website.
 - No user profiles, exported pet codes, game packets or credentials are stored here.
 
